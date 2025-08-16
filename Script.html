@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪔 Janmashtami Special - Join 9 Channels & Earn | Krishna Blessings 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Kalam:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --krishna-blue: #4a6bdf;
+            --krishna-dark: #303f9f;
+            --krishna-yellow: #ffd700;
+            --krishna-peacock: #00ac9a;
+            --krishna-pink: #ff6b9e;
+            --white: #ffffff;
+            --light-bg: #f5f0ff;
+            --success: #28a745;
+            --error: #dc3545;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 90% 10%, rgba(74, 107, 223, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 10% 80%, rgba(255, 214, 0, 0.05) 0%, transparent 20%);
+        }
+        
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+        }
+        
+        /* Flute Design */
+        .flute {
+            position: absolute;
+            width: 40px;
+            height: 120px;
+            right: 10px;
+            top: 50px;
+            background: linear-gradient(to bottom, #8b5a2b, #a67c52);
+            border-radius: 50px;
+            transform: rotate(15deg);
+            z-index: -1;
+            opacity: 0.3;
+        }
+        
+        .flute::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 10px;
+            background: #5d4037;
+            border-radius: 5px;
+        }
+        
+        .flute::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #000;
+            border-radius: 50%;
+            top: 30px;
+            left: 16px;
+            box-shadow: 0 20px 0 #000, 0 40px 0 #000, 0 60px 0 #000;
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            margin: 20px 0 30px;
+            position: relative;
+        }
+        
+        .janmashtami-title {
+            font-family: 'Kalam', cursive;
+            font-size: 32px;
+            background: linear-gradient(to right, var(--krishna-blue), var(--krishna-peacock));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .janmashtami-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, var(--krishna-yellow), var(--krishna-pink));
+            border-radius: 3px;
+        }
+        
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--krishna-blue);
+            margin-bottom: 15px;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 28px;
+            color: var(--krishna-yellow);
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: var(--krishna-dark);
+            font-weight: 800;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        /* Channel Cards */
+        .channel-container {
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+        
+        .channel-container::-webkit-scrollbar {
+            width: 5px;
+        }
+        
+        .channel-container::-webkit-scrollbar-thumb {
+            background: var(--krishna-blue);
+            border-radius: 10px;
+        }
+        
+        .channel-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border-left: 4px solid var(--krishna-blue);
+            animation: cardEntrance 0.8s ease-out;
+            animation-fill-mode: backwards;
+        }
+        
+        .channel-card:nth-child(1) { animation-delay: 0.1s; }
+        .channel-card:nth-child(2) { animation-delay: 0.2s; }
+        .channel-card:nth-child(3) { animation-delay: 0.3s; }
+        .channel-card:nth-child(4) { animation-delay: 0.4s; }
+        .channel-card:nth-child(5) { animation-delay: 0.5s; }
+        .channel-card:nth-child(6) { animation-delay: 0.6s; }
+        .channel-card:nth-child(7) { animation-delay: 0.7s; }
+        .channel-card:nth-child(8) { animation-delay: 0.8s; }
+        .channel-card:nth-child(9) { animation-delay: 0.9s; }
+        
+        @keyframes cardEntrance {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .channel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(74, 107, 223, 0.05), rgba(255, 214, 0, 0.05));
+            z-index: 0;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .channel-card:hover::before {
+            opacity: 1;
+        }
+        
+        .channel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .channel-card.completed {
+            border-left: 4px solid var(--success);
+            background: rgba(40, 167, 69, 0.05);
+        }
+        
+        .channel-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .channel-icon {
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, var(--krishna-blue), var(--krishna-peacock));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+        
+        .channel-title {
+            font-weight: 600;
+            font-size: 16px;
+            color: var(--krishna-dark);
+        }
+        
+        .reward-badge {
+            background: linear-gradient(to right, var(--krishna-yellow), var(--krishna-pink));
+            color: white;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 20px;
+            margin-left: auto;
+            font-weight: 700;
+            white-space: nowrap;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .join-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(to right, var(--krishna-blue), var(--krishna-dark));
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .join-btn i {
+            margin-right: 8px;
+            font-size: 16px;
+        }
+        
+        .join-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .join-btn:hover::before {
+            left: 100%;
+        }
+        
+        .join-btn:hover {
+            box-shadow: 0 5px 15px rgba(74, 107, 223, 0.4);
+        }
+        
+        .join-btn.completed {
+            background: var(--success);
+            cursor: default;
+        }
+        
+        .join-btn.completed:hover {
+            box-shadow: none;
+        }
+        
+        .join-btn.completed::before {
+            display: none;
+        }
+        
+        /* Bonus Section */
+        .bonus-section {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px 15px;
+            background: linear-gradient(135deg, var(--krishna-blue), var(--krishna-dark));
+            color: white;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .bonus-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: rotate 15s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .bonus-amount {
+            font-size: 36px;
+            font-weight: 800;
+            margin: 10px 0;
+            display: inline-block;
+            background: linear-gradient(to right, var(--krishna-yellow), var(--krishna-pink));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+        
+        .bonus-amount::after {
+            content: '🪙';
+            position: absolute;
+            right: -25px;
+            top: -10px;
+            font-size: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .bonus-text {
+            font-size: 14px;
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 25px;
+            background: linear-gradient(to right, var(--krishna-yellow), var(--krishna-pink));
+            color: #333;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.3);
+            margin-top: 10px;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, var(--krishna-pink), var(--krishna-yellow));
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .cta-button:hover::before {
+            opacity: 1;
+        }
+        
+        .cta-button:disabled {
+            background: #e0e0e0;
+            cursor: not-allowed;
+            box-shadow: none;
+            color: #9e9e9e;
+        }
+        
+        .cta-button:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 214, 0, 0.4);
+        }
+        
+        .cta-button i {
+            margin-right: 8px;
+        }
+        
+        /* Withdraw Popup */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(5px);
+        }
+        
+        .popup-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .withdraw-popup {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+            box-shadow: var(--shadow-lg);
+            transform: scale(0.9);
+            opacity: 0;
+            transition: var(--transition);
+            border: 2px solid var(--krishna-yellow);
+        }
+        
+        .popup-overlay.active .withdraw-popup {
+            transform: scale(1);
+            opacity: 1;
+        }
+        
+        .withdraw-popup h2 {
+            color: var(--krishna-dark);
+            margin-bottom: 15px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+        
+        .withdraw-popup .subtitle {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        
+        .popup-amount {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--krishna-yellow), var(--krishna-pink));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin: 10px 0;
+        }
+        
+        .input-group {
+            margin: 15px 0;
+            text-align: left;
+        }
+        
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--krishna-dark);
+            font-size: 15px;
+        }
+        
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: 'Poppins', sans-serif;
+            transition: var(--transition);
+        }
+        
+        .input-group input:focus {
+            border-color: var(--krishna-blue);
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(74, 107, 223, 0.1);
+        }
+        
+        .error-message {
+            color: var(--error);
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+        }
+        
+        .popup-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(to right, var(--krishna-blue), var(--krishna-dark));
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 15px;
+        }
+        
+        .popup-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(74, 107, 223, 0.4);
+        }
+        
+        .close-popup {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            font-size: 22px;
+            cursor: pointer;
+            color: #999;
+            transition: var(--transition);
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .close-popup:hover {
+            background: rgba(0, 0, 0, 0.05);
+            color: var(--error);
+        }
+        
+        .confirmation-message {
+            display: none;
+            margin-top: 15px;
+            padding: 12px;
+            background: rgba(40, 167, 69, 0.1);
+            border-radius: 8px;
+            color: var(--success);
+            font-weight: 600;
+            font-size: 15px;
+            border: 1px solid rgba(40, 167, 69, 0.3);
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            color: #666;
+            font-size: 13px;
+            animation: fadeIn 1s ease-out;
+            position: relative;
+        }
+        
+        footer::before {
+            content: '🪔';
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 20px;
+            opacity: 0.3;
+        }
+        
+        footer::after {
+            content: '🪔';
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 20px;
+            opacity: 0.3;
+        }
+        
+        /* Floating Butter Pots */
+        .butter-pot {
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background: var(--krishna-yellow);
+            border-radius: 50% 50% 40% 40%;
+            z-index: -1;
+            opacity: 0.2;
+        }
+        
+        .butter-pot::before {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 4px;
+            background: #8d6e63;
+            top: -4px;
+            left: 8px;
+            border-radius: 4px 4px 0 0;
+        }
+        
+        .butter-pot-1 {
+            top: 20%;
+            left: 5%;
+            animation: floatButter 8s ease-in-out infinite;
+        }
+        
+        .butter-pot-2 {
+            top: 70%;
+            right: 5%;
+            animation: floatButter 10s ease-in-out infinite 2s;
+        }
+        
+        @keyframes floatButter {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(10deg); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 480px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .janmashtami-title {
+                font-size: 28px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .channel-card {
+                padding: 12px;
+            }
+            
+            .bonus-amount {
+                font-size: 32px;
+            }
+            
+            .cta-button {
+                padding: 10px 20px;
+                font-size: 15px;
+            }
+            
+            .withdraw-popup {
+                padding: 20px 15px;
+            }
+            
+            .popup-amount {
+                font-size: 28px;
+            }
+            
+            .flute {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="flute"></div>
+        <div class="butter-pot butter-pot-1"></div>
+        <div class="butter-pot butter-pot-2"></div>
+        
+        <header>
+            <div class="janmashtami-title">Janmashtami Special</div>
+            <div class="logo">
+                <i class="fas fa-hand-holding-heart"></i>
+                <span>Krishna Rewards 2025</span>
+            </div>
+            <h1>🪔 Join 9 Channels & Earn Upto 100₹</h1>
+            <p class="subtitle">Complete all channels to receive Krishna's blessings!</p>
+        </header>
+        
+        <div class="channel-container">
+            <!-- Channel 1 -->
+            <div class="channel-card" id="channel1">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="channel-title">Rozana Tips</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel1">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 2 -->
+            <div class="channel-card" id="channel2">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="channel-title">Champ Cash</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel2">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 3 -->
+            <div class="channel-card" id="channel3">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="channel-title">Earning Tricks</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel3">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 4 -->
+            <div class="channel-card" id="channel4">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="channel-title">Earning Craze</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel4">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 5 -->
+            <div class="channel-card" id="channel5">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-elephant"></i>
+                    </div>
+                    <div class="channel-title">Play With Ganpat</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel5">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 6 -->
+            <div class="channel-card" id="channel6">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-chess-knight"></i>
+                    </div>
+                    <div class="channel-title">Earning Edge</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel6">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 7 -->
+            <div class="channel-card" id="channel7">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <div class="channel-title">RAM EARNING</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel7">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 8 -->
+            <div class="channel-card" id="channel8">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="channel-title">Hyper Earner</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel8">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+            
+            <!-- Channel 9 -->
+            <div class="channel-card" id="channel9">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <div class="channel-title">Cash Loots</div>
+                    <div class="reward-badge">Upto 100₹</div>
+                </div>
+                <button class="join-btn" id="joinChannel9">
+                    <i class="fab fa-telegram"></i> JOIN & GET
+                </button>
+            </div>
+        </div>
+        
+        <div class="bonus-section">
+            <div style="position: relative; z-index: 1;">
+                <p class="bonus-text">Krishna's gift for you</p>
+                <div class="bonus-amount" id="bonusAmount">₹0</div>
+                <p class="bonus-text">Complete all 9 channels to claim your reward</p>
+                <button id="withdrawBtn" class="cta-button" disabled>
+                    <i class="fas fa-lock"></i> Complete to Unlock
+                </button>
+            </div>
+        </div>
+        
+        <footer>
+            🪔 Happy Janmashtami 2025 🪔
+        </footer>
+    </div>
+    
+    <!-- Withdraw Popup -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="withdraw-popup">
+            <button class="close-popup" id="closePopup">&times;</button>
+            <h2>🪔 Janmashtami Blessings!</h2>
+            <p class="subtitle">Krishna has gifted you this reward!</p>
+            
+            <div class="popup-amount" id="popupAmount">₹0</div>
+            
+            <div class="input-group">
+                <label for="upiId">Enter your UPI ID to receive blessings</label>
+                <input type="text" id="upiId" placeholder="yourname@upi">
+                <div class="error-message" id="upiError">Please enter a valid UPI ID</div>
+            </div>
+            
+            <button id="confirmWithdraw" class="popup-button">
+                <i class="fas fa-rupee-sign"></i> Claim Blessings
+            </button>
+            
+            <div class="confirmation-message" id="confirmationMessage">
+                <i class="fas fa-check-circle"></i> Your ₹<span id="confirmedAmount">0</span> will be credited within 24 hours!
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Channel links
+            const channelLinks = [
+                "https://t.me/+u0fAy6TjSKJkYWQ1", // Rozana Tips
+                "https://t.me/ChampCash01", // Champ Cash
+                "https://t.me/+oZ3azu1OycpiY2Rl", // Earning Tricks
+                "https://t.me/Earningcraze", // Earning Craze
+                "https://t.me/+LxxI630RnCNmZGRl", // Play With Ganpat
+                "https://t.me/+yO-HRnipi3M2ZjM9", // Earning Edge
+                "https://t.me/+F-WPRVxkWUI0MGJl", // RAM EARNING
+                "https://t.me/+RcHuLvWuf-NiNTFl", // Hyper Earner
+                "https://t.me/+gl9FRwQ8tvwxNmJl" // Cash Loots
+            ];
+            
+            // DOM elements
+            const channelCards = [
+                document.getElementById('channel1'),
+                document.getElementById('channel2'),
+                document.getElementById('channel3'),
+                document.getElementById('channel4'),
+                document.getElementById('channel5'),
+                document.getElementById('channel6'),
+                document.getElementById('channel7'),
+                document.getElementById('channel8'),
+                document.getElementById('channel9')
+            ];
+            
+            const joinButtons = [
+                document.getElementById('joinChannel1'),
+                document.getElementById('joinChannel2'),
+                document.getElementById('joinChannel3'),
+                document.getElementById('joinChannel4'),
+                document.getElementById('joinChannel5'),
+                document.getElementById('joinChannel6'),
+                document.getElementById('joinChannel7'),
+                document.getElementById('joinChannel8'),
+                document.getElementById('joinChannel9')
+            ];
+            
+            const bonusAmountEl = document.getElementById('bonusAmount');
+            const withdrawBtn = document.getElementById('withdrawBtn');
+            const popupOverlay = document.getElementById('popupOverlay');
+            const closePopup = document.getElementById('closePopup');
+            const popupAmount = document.getElementById('popupAmount');
+            const upiIdInput = document.getElementById('upiId');
+            const upiError = document.getElementById('upiError');
+            const confirmWithdraw = document.getElementById('confirmWithdraw');
+            const confirmationMessage = document.getElementById('confirmationMessage');
+            const confirmedAmount = document.getElementById('confirmedAmount');
+            
+            // State
+            let completedChannels = 0;
+            const totalChannels = 9;
+            let bonusAmount = 0;
+            
+            // Generate random bonus amount between 50 and 100
+            function getRandomBonus() {
+                return Math.floor(Math.random() * 51) + 50; // 50-100
+            }
+            
+            // Validate UPI ID
+            function validateUPI(upi) {
+                const upiRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9]+$/;
+                return upiRegex.test(upi);
+            }
+            
+            // Update bonus amount display
+            function updateBonus() {
+                const perChannelBonus = Math.floor(bonusAmount / totalChannels);
+                const displayAmount = completedChannels * perChannelBonus;
+                bonusAmountEl.textContent = `₹${displayAmount}`;
+                
+                // If all completed, show full amount
+                if (completedChannels === totalChannels) {
+                    bonusAmountEl.textContent = `₹${bonusAmount}`;
+                    withdrawBtn.disabled = false;
+                    withdrawBtn.innerHTML = '<i class="fas fa-gift"></i> Claim Blessings Now!';
+                    
+                    // Add celebration effect
+                    bonusAmountEl.classList.add('bounce');
+                }
+            }
+            
+            // Mark channel as completed
+            function markChannelComplete(index) {
+                channelCards[index].classList.add('completed');
+                joinButtons[index].classList.add('completed');
+                joinButtons[index].innerHTML = '<i class="fas fa-check"></i> JOINED';
+                joinButtons[index].disabled = true;
+                
+                completedChannels++;
+                
+                // Generate bonus amount if not already set
+                if (bonusAmount === 0) {
+                    bonusAmount = getRandomBonus();
+                }
+                
+                updateBonus();
+            }
+            
+            // Show withdraw popup
+            function showWithdrawPopup() {
+                popupAmount.textContent = `₹${bonusAmount}`;
+                confirmedAmount.textContent = bonusAmount;
+                popupOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            // Hide withdraw popup
+            function hideWithdrawPopup() {
+                popupOverlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+            
+            // Process withdrawal
+            function processWithdrawal() {
+                const upiId = upiIdInput.value.trim();
+                
+                if (!upiId) {
+                    upiError.textContent = "Please enter your UPI ID";
+                    upiError.style.display = 'block';
+                    upiIdInput.focus();
+                    return;
+                }
+                
+                if (!validateUPI(upiId)) {
+                    upiError.textContent = "Please enter a valid UPI ID (e.g. name@upi)";
+                    upiError.style.display = 'block';
+                    upiIdInput.focus();
+                    return;
+                }
+                
+                // If validation passes
+                upiError.style.display = 'none';
+                confirmationMessage.style.display = 'block';
+                
+                // In a real app, you would send this data to your server here
+                console.log(`Processing ₹${bonusAmount} to UPI ID: ${upiId}`);
+                
+                // Reset form after 5 seconds
+                setTimeout(() => {
+                    hideWithdrawPopup();
+                    upiIdInput.value = '';
+                    confirmationMessage.style.display = 'none';
+                }, 5000);
+            }
+            
+            // Event listeners for join buttons
+            joinButtons.forEach((button, index) => {
+                button.addEventListener('click', function() {
+                    // Open channel in new tab
+                    window.open(channelLinks[index], '_blank');
+                    
+                    // Mark as completed
+                    markChannelComplete(index);
+                });
+            });
+            
+            // Event listener for withdraw button
+            withdrawBtn.addEventListener('click', function() {
+                if (!this.disabled) {
+                    showWithdrawPopup();
+                }
+            });
+            
+            // Event listeners for popup
+            closePopup.addEventListener('click', hideWithdrawPopup);
+            
+            popupOverlay.addEventListener('click', function(e) {
+                if (e.target === popupOverlay) {
+                    hideWithdrawPopup();
+                }
+            });
+            
+            confirmWithdraw.addEventListener('click', processWithdrawal);
+            
+            // Validate UPI as user types
+            upiIdInput.addEventListener('input', function() {
+                if (upiIdInput.value.trim()) {
+                    upiError.style.display = 'none';
+                }
+            });
+            
+            // Add enter key functionality for UPI input
+            upiIdInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    processWithdrawal();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
